@@ -94,16 +94,16 @@ module.exports = {
     },
     
     // Timezone
-    timezone: 'Asia/Kolkata',
+    timezone: 'Africa/Kolkata',
     
     // Limits
     maxWarnings: 3,
     
     // Social Links (optional)
     social: {
-      github: 'https://github.com/mruniquehacker',
-      instagram: 'https://instagram.com/kngightbotmd',
-      youtube: 'http://youtube.com/@mr_unique_hacker'
+      
+    https://chat.whatsapp.com/IQ7AdAwS93GKv4vBSqcoNb?s=cl&p=a&iam=2
+      
     }
 };
   
