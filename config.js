@@ -94,7 +94,7 @@ module.exports = {
     },
     
     // Timezone
-    timezone: 'Africa/Kolkata',
+    timezone: 'Asia/Kolkata',
     
     // Limits
     maxWarnings: 3,
