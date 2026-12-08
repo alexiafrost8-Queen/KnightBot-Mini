@@ -101,9 +101,7 @@ module.exports = {
     
     // Social Links (optional)
     social: {
-      
-    https://chat.whatsapp.com/IQ7AdAwS93GKv4vBSqcoNb?s=cl&p=a&iam=2
-      
+      groupLink: 'https://chat.whatsapp.com/IQ7AdAwS93GKv4vBSqcoNb?s=cl&p=a&iam=2'
     }
 };
   
